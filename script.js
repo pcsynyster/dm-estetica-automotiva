@@ -36,7 +36,7 @@ const SIZES = {
 const MOTO_SERVICES = [
   {
     id: "moto-basic", vehicle: "moto", type: "lavagem", name: "Lavagem", highlight: "Basic", sub: "Lavagem detalhada com cera protetiva",
-    prices: { P: 50, M: 80, G: 100 },
+    prices: { P: 70, M: 100, G: 120 },
     items: [
       "Lavagem detalhada com shampoo para motocicleta",
       "Limpeza detalhada do motor",
@@ -95,7 +95,7 @@ const MOTO_SERVICES = [
 const SERVICES = [
   {
     id: "completa", type: "lavagem", name: "Lavagem", highlight: "Completa", sub: "O essencial bem feito",
-    prices: { P: 80, M: 100, G: 120 },
+    prices: { P: 100, M: 120, G: 130 },
     items: [
       "Lavagem externa com shampoo automotivo",
       "Limpeza simples das rodas e caixas de roda",
@@ -134,7 +134,7 @@ const SERVICES = [
   },
   {
     id: "master", type: "tratamento", name: "Tratamento", highlight: "Master", sub: "Enceramento técnico + restauração de faróis",
-    prices: { P: 350, M: 380, G: 400 },
+    prices: { P: 400, M: 450, G: 500 },
     items: [
       "Lavagem detalhada com descontaminação completa",
       "Remoção de manchas de chuva ácida dos vidros",
@@ -148,7 +148,7 @@ const SERVICES = [
   },
   {
     id: "gold", type: "tratamento", name: "Tratamento", highlight: "Gold", sub: "Polimento comercial",
-    prices: { P: 350, M: 400, G: 450 },
+    prices: { P: 400, M: 450, G: 500 },
     items: [
       "Lavagem detalhada com descontaminação completa",
       "Aspiração interna e limpeza dos tapetes",
