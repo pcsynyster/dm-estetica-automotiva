@@ -347,7 +347,7 @@ input, textarea { font: inherit; letter-spacing: inherit; }
 .card__more {
   font-size: .92rem;
   font-weight: 500;
-  color: var(--text);
+  color: #ffd60a;
   padding: 4px;
 }
 .card__more:hover { text-decoration: underline; text-underline-offset: 3px; }
